@@ -1,0 +1,14 @@
+[project]
+name = "causal-ml-tutorial"
+version = "0.1.0"
+description = "From predictive ML to causal inference — a hands-on tutorial"
+requires-python = ">=3.10"
+
+dependencies = [
+    "causaldata",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "jupyter",
+]
